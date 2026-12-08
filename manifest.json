@@ -1,0 +1,17 @@
+{
+  "name": "KEVN Music Lab",
+  "short_name": "KEVN",
+  "description": "KEVN Music Lab - Piano Roll, MIDI, Sheet Music",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a1a33",
+  "theme_color": "#FFD700",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
