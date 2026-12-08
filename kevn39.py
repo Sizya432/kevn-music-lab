@@ -43,7 +43,7 @@ async def vp(d:dict):
  if not t or len(t)<6: return {"ok":False,"msg":"Invalid Transaction"}
  if os.path.exists(tf(t)): return {"ok":False,"msg":"Transaction already used."}
  json.dump({"txn":t,"method":d.get("method"),"time":time.time()},open(tf(t),"w"));return {"ok":True}
-HTML=r"""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KEVN MUSIC LAB</title><style>
+HTML=r"""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KEVN MUSIC LAB</title><style><link rel="manifest" href="/manifest.json"><img src="/logo.png" style="width:90px;height:90px;border-radius:50%;border:3px solid #FFD700;animation:logoBounce 2s infinite,logoGlow 1.5s infinite alternate;display:block;margin:0 auto;"><style>@keyframes logoBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px) scale(1.05)}}@keyframes logoGlow{from{box-shadow:0 0 5px #FFD700}to{box-shadow:0 0 25px #FFD700,0 0 40px #FFD700}}</style>
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:Arial;color:#fff;background:#0a1a33}header{padding:10px;text-align:center;border-bottom:2px solid #FFD700;background:#111}
 .titleLogo{width:58px;height:58px;border-radius:10px;object-fit:cover;border:2px solid #FFD700}.squareLogo{width:170px;height:170px;border-radius:14px;object-fit:cover;border:3px solid #FFD700}
 .top{display:flex;gap:10px;padding:10px;flex-wrap:wrap;justify-content:center}.card{background:#1a1a1a;border:1px solid #FFD700;border-radius:12px;padding:12px;width:480px;max-width:95vw}
