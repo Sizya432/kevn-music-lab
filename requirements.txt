@@ -1,5 +1,0 @@
-fastapi
-uvicorn
-yt-dlp
-numpy
-python-multipart
